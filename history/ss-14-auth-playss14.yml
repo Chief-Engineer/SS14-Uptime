@@ -1,7 +1,7 @@
 url: https://auth.playss14.com/api/query/userid?userid=$TOP_SECRET_VALID_SS14_USER
 status: up
 code: 200
-responseTime: 309
-lastUpdated: 2026-12-24T02:57:55.511Z
+responseTime: 514
+lastUpdated: 2026-12-25T02:50:38.257Z
 startTime: 2026-06-15T18:45:13.648Z
 generator: Upptime <https://github.com/upptime/upptime>
